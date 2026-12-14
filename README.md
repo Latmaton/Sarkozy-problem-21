@@ -1,6 +1,6 @@
 # An almost-all version of Problem 21 on Sárközy’s list
 
-**Yuchen Ding and Honghu Liu** · [Read the paper (PDF)](Ding-Liu-Sarkozy21.pdf)
+**Yuchen Ding and Honghu Liu** · [ResearchGate](https://www.researchgate.net/publication/419268773_An_almost-all_version_of_Problem_21_on_Sarkozy's_list)
 
 Let $s(\mathcal A,m)$ count the ordered pairs $(a,b)\in\mathcal A^2$ with $ab=m$. Let $F(n)$ be the largest $k$ for which some set $\mathcal A$ of positive integers makes
 $s(\mathcal A,n+1),\ldots,s(\mathcal A,n+k)$ pairwise distinct.
